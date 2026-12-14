@@ -1,0 +1,5 @@
+medir
+*.o
+*.zip
+*.log
+__pycache__/
