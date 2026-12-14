@@ -6,16 +6,13 @@ Compara o tempo de 9 algoritmos de ordenação em vetores crescentes, decrescent
 
 Algoritmos comparados: Bubble Sort, Bubble Sort melhorado, Quick Sort com pivô no primeiro e no central, Insertion Sort, Shell Sort, Selection Sort, Heap Sort e Merge Sort.
 
-## Autor
-
-Paulo Celso dos Santos Júnior
-
 ## Conteúdo
 
 - [`algoritmos/`](algoritmos/): um arquivo `.c` por algoritmo e o `algoritmos.h`
 - [`medir.c`](medir.c): mede os tempos e grava `resultados/tempos.csv`
 - [`graficos.py`](graficos.py): lê o CSV e gera os gráficos e as tabelas
 - [`Makefile`](Makefile) e [`executar.sh`](executar.sh): compilação e execução
+- [`relatorio/`](relatorio/): relatório em PDF com a análise completa
 - `resultados/`: criada pela execução
 
 ## Como executar
